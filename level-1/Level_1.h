@@ -1,0 +1,27 @@
+typedef unsigned long long _ull_;
+
+void scrabblescore();
+void timestable();
+void fibonaccisequence();
+void tristars();
+void trinumsincreaseperline();
+void trinumssame();
+void trinumsincrease();
+void onesseries();
+void reversenumber2();
+void palindrometesting();
+void divisiblexyz();
+void triwithonesorzeros();
+void harmonicseries();
+void lastandfirstname();
+float calculate();
+float getnum();
+void phonenumbertranslate();
+void repeateddigits();
+void numofeachdigit();
+void reverse2();
+void rowandcolumn();
+void lastandfirstnamewithlabel();
+void reversesentence();
+void caesarcipherenterandprint();
+void test_oops();
